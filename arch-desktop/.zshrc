@@ -1,9 +1,6 @@
 # Enable starship
 eval "$(starship init zsh)"
 
-# Enable fastfetch
-fastfetch
-
 # Enable AUTO_CD option
 setopt AUTO_CD
 
