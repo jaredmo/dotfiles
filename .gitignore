@@ -3,3 +3,6 @@ wallpaper.jpg
 sway/.config/gtk-3.0/*
 sway/.config/gtk-4.0/*
 !settings.ini
+**/.gnupg/*
+!**/.gnupg/gpg-agent.conf
+**/.config/gh/hosts.yml
