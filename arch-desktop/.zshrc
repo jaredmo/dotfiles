@@ -98,7 +98,7 @@ alias vim="nvim"
 alias updatemirrors="sudo reflector --verbose --country 'United States' --latest 100 --protocol https --sort rate --save /etc/pacman.d/mirrorlist"
 alias minimize-manual="comm -23 <(pacman -Qqe | sort) <(pacman -Qqett | sort)"
 alias update="sudo pacman -Sy && pacman -Qu"
-alias upgrade="sudo pacman -Syu && pacdiff -o && flatpak update -y"
+alias upgrade="yay && pacdiff -o && flatpak update -y"
 
 # Start ssh-agent
 if ! pgrep -u "$USER" ssh-agent > /dev/null; then
