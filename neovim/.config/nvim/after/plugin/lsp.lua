@@ -3,16 +3,16 @@ require("mason").setup()
 require("mason-lspconfig").setup {
     automatic_enable = true,
     ensure_installed = {
-        'bashls',
-        --'clangd',
-        'eslint',
-        'gopls',
-        'lua_ls',
-        'marksman',
-        'pyright',
-        --'ruff_lsp',
-        --'rust_analyzer',
-        --'yamlls',
+        -- 'bashls',
+        -- 'clangd',
+        -- 'eslint',
+        -- 'gopls',
+        -- 'lua_ls',
+        -- 'marksman',
+        -- 'pyright',
+        -- 'ruff_lsp',
+        -- 'rust_analyzer',
+        -- 'yamlls',
     }
 }
 
